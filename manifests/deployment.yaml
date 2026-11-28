@@ -6,7 +6,7 @@ metadata:
   labels:
     app: playground
 spec:
-  replicas: 3
+  replicas: 2
   selector:
     matchLabels:
       app: playground
@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: playground
-          image: wil42/playground:v1
+          image: wil42/playground:v2
           ports:
             - containerPort: 8888
